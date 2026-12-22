@@ -1,14 +1,14 @@
 {
-  "lastSuccessfulRun": "2026-12-22T04:29:18.715Z",
-  "lastRun": "2026-12-22T04:29:18.715Z",
+  "lastSuccessfulRun": "2026-12-22T09:10:07.233Z",
+  "lastRun": "2026-12-22T09:10:07.233Z",
   "sources": [
     {
       "sourceId": "handmatig",
       "sourceName": "Alternatief verzameld",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
       "fetched": 0
     },
     {
@@ -16,8 +16,8 @@
       "sourceName": "Hedon",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
       "fetched": 62,
       "notes": "62 voorstellingen van 109 in het programma"
     },
@@ -26,8 +26,8 @@
       "sourceName": "Pathé",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
       "fetched": 24,
       "notes": "24 kinderfilms en Kleuterbios-dagen"
     },
@@ -36,18 +36,18 @@
       "sourceName": "Stadkamer",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
-      "fetched": 47,
-      "notes": "47 activiteiten van 57 (9 spreekuren overgeslagen)"
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
+      "fetched": 44,
+      "notes": "44 activiteiten van 54 (9 spreekuren overgeslagen)"
     },
     {
       "sourceId": "vaste-plekken",
       "sourceName": "Vaste plekken",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
       "fetched": 10,
       "notes": "10 vaste plekken"
     },
@@ -56,10 +56,10 @@
       "sourceName": "VisitZwolle",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
       "fetched": 1221,
-      "notes": "1221 activiteit-dagen over 105 dagen; 813 met soort; 1220 met intro (6 detailpagina's opgehaald)"
+      "notes": "1221 activiteit-dagen over 105 dagen; 813 met soort; 1220 met intro (0 detailpagina's opgehaald)"
     },
     {
       "sourceId": "voorbeeld-ical",
@@ -80,18 +80,18 @@
       "sourceName": "Zwolse Theaters (De Spiegel en Odeon)",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T04:18:08.660Z",
-      "lastSuccess": "2026-12-22T04:18:08.660Z",
+      "lastAttempt": "2026-12-22T08:59:10.448Z",
+      "lastSuccess": "2026-12-22T08:59:10.448Z",
       "fetched": 222,
       "notes": "222 voorstellingen van 282 producties (282 in het programma)"
     }
   ],
   "totals": {
     "active": 1351,
-    "added": 119,
-    "updated": 34,
-    "cancelled": 1,
-    "expired": 26,
+    "added": 0,
+    "updated": 1,
+    "cancelled": 0,
+    "expired": 0,
     "merged": 242
   }
 }
